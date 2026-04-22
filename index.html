@@ -1,0 +1,2019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivani Tripathi | Unleash Your Power</title>
+  <meta name="description" content="Premium gym coaching landing page for a strong female trainer and powerlifter with elite programs, transformations, pricing, and contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050608;
+      --bg-soft: #0b0f15;
+      --surface: rgba(16, 21, 30, 0.7);
+      --surface-strong: rgba(20, 27, 39, 0.9);
+      --surface-border: rgba(255, 255, 255, 0.08);
+      --text: #f5f7ff;
+      --muted: #9aa6c2;
+      --blue: #3ea6ff;
+      --red: #ff3d6e;
+      --purple: #8b5cf6;
+      --cyan: #48d5ff;
+      --gradient: linear-gradient(120deg, #48d5ff 0%, #8b5cf6 50%, #ff3d6e 100%);
+      --gradient-soft: linear-gradient(135deg, rgba(72, 213, 255, 0.24), rgba(139, 92, 246, 0.18), rgba(255, 61, 110, 0.24));
+      --shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+      --shadow-glow: 0 0 0 1px rgba(72, 213, 255, 0.12), 0 0 24px rgba(72, 213, 255, 0.22), 0 0 48px rgba(139, 92, 246, 0.18);
+      --radius-lg: 28px;
+      --radius-md: 20px;
+      --radius-sm: 14px;
+      --nav-height: 78px;
+      --container: min(1180px, calc(100vw - 2rem));
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(62, 166, 255, 0.18), transparent 28%),
+        radial-gradient(circle at 85% 15%, rgba(255, 61, 110, 0.12), transparent 26%),
+        radial-gradient(circle at bottom right, rgba(139, 92, 246, 0.18), transparent 28%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 110px 110px;
+      mask-image: radial-gradient(circle at center, black 40%, transparent 88%);
+      opacity: 0.35;
+      z-index: -2;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    textarea {
+      font: inherit;
+    }
+
+    .loader {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 30% 20%, rgba(72, 213, 255, 0.18), transparent 20%),
+        radial-gradient(circle at 70% 25%, rgba(255, 61, 110, 0.16), transparent 24%),
+        #040507;
+      z-index: 9999;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+
+    .loader.hidden {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .loader-core {
+      position: relative;
+      width: 120px;
+      height: 120px;
+      display: grid;
+      place-items: center;
+    }
+
+    .loader-core::before,
+    .loader-core::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      border-top-color: var(--cyan);
+      border-right-color: rgba(139, 92, 246, 0.9);
+      animation: spin 1.2s linear infinite;
+      box-shadow: 0 0 24px rgba(72, 213, 255, 0.22);
+    }
+
+    .loader-core::after {
+      inset: 18px;
+      border-top-color: var(--red);
+      border-right-color: rgba(72, 213, 255, 0.9);
+      animation-direction: reverse;
+      animation-duration: 0.9s;
+    }
+
+    .loader-text {
+      font-family: "Montserrat", sans-serif;
+      letter-spacing: 0.3rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .section {
+      position: relative;
+      padding: 5.75rem 0;
+    }
+
+    .container {
+      width: var(--container);
+      margin: 0 auto;
+    }
+
+    .section-header {
+      display: grid;
+      gap: 0.85rem;
+      margin-bottom: 2.6rem;
+      max-width: 680px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2rem;
+      color: var(--cyan);
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 38px;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(72, 213, 255, 0), rgba(72, 213, 255, 0.9));
+    }
+
+    .section-header h2,
+    .hero-content h1,
+    .cta-panel h2 {
+      font-family: "Montserrat", sans-serif;
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2.35rem, 6vw, 4rem);
+      text-transform: uppercase;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .section-header p,
+    .hero-content p,
+    .about-copy p,
+    .program-card p,
+    .pricing-card p,
+    .testimonial p,
+    .contact-info p,
+    .cta-panel p,
+    .footer-copy {
+      color: var(--muted);
+    }
+
+    .glass {
+      background: linear-gradient(180deg, rgba(20, 27, 39, 0.72), rgba(10, 13, 20, 0.58));
+      border: 1px solid var(--surface-border);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+    }
+
+    .glow-border {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .glow-border::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      padding: 1px;
+      border-radius: inherit;
+      background: linear-gradient(120deg, rgba(72, 213, 255, 0.9), rgba(139, 92, 246, 0.5), rgba(255, 61, 110, 0.85));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+
+    .glow-border:hover::before,
+    .glow-border:focus-within::before {
+      opacity: 1;
+    }
+
+    .navbar {
+      position: fixed;
+      inset: 0 0 auto;
+      height: var(--nav-height);
+      z-index: 1000;
+      transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, backdrop-filter 0.35s ease;
+    }
+
+    .navbar.scrolled {
+      background: rgba(6, 8, 12, 0.72);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28);
+    }
+
+    .nav-inner {
+      width: var(--container);
+      margin: 0 auto;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.92rem;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(72, 213, 255, 0.18), rgba(255, 61, 110, 0.15));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: var(--shadow-glow);
+    }
+
+    .brand-mark span {
+      font-size: 1.2rem;
+      font-weight: 800;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .nav-links {
+      position: fixed;
+      top: calc(var(--nav-height) + 0.75rem);
+      left: 1rem;
+      right: 1rem;
+      display: grid;
+      gap: 0.5rem;
+      padding: 1rem;
+      border-radius: 24px;
+      background: rgba(6, 8, 12, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      transform: translateY(-12px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+    }
+
+    .nav-links.active {
+      transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .nav-links a {
+      padding: 0.9rem 1rem;
+      border-radius: 16px;
+      color: var(--muted);
+      transition: color 0.3s ease, background 0.3s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .nav-toggle {
+      width: 48px;
+      height: 48px;
+      display: inline-grid;
+      place-items: center;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .nav-toggle svg,
+    .program-icon svg,
+    .social-link svg,
+    .contact-item svg {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+    }
+
+    .desktop-only {
+      display: none;
+    }
+
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      min-width: 160px;
+      padding: 0.95rem 1.35rem;
+      border: 0;
+      border-radius: 999px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease, background 0.28s ease;
+      isolation: isolate;
+    }
+
+    .btn span {
+      position: relative;
+      z-index: 2;
+    }
+
+    .btn-primary {
+      background: var(--gradient);
+      box-shadow: 0 20px 40px rgba(87, 91, 255, 0.25), 0 8px 18px rgba(255, 61, 110, 0.18);
+    }
+
+    .btn-secondary,
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px rgba(72, 213, 255, 0.12), 0 0 32px rgba(255, 61, 110, 0.14);
+    }
+
+    .btn-ghost:hover,
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(72, 213, 255, 0.25);
+    }
+
+    .btn::after {
+      content: "";
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      background: rgba(255, 255, 255, 0.42);
+      border-radius: 50%;
+      transform: scale(0);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .btn.ripple-active::after {
+      animation: ripple 0.7s ease-out;
+      left: var(--ripple-x);
+      top: var(--ripple-y);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: stretch;
+      padding: 0;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(4, 6, 9, 0.92) 0%, rgba(4, 6, 9, 0.64) 45%, rgba(4, 6, 9, 0.74) 100%),
+        linear-gradient(180deg, rgba(4, 6, 9, 0.18), rgba(4, 6, 9, 0.84)),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: auto -10% -20% auto;
+      width: 60vw;
+      height: 60vw;
+      max-width: 720px;
+      max-height: 720px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(72, 213, 255, 0.22), rgba(139, 92, 246, 0.08), transparent 68%);
+      filter: blur(14px);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(0deg, rgba(5, 6, 8, 1) 0%, rgba(5, 6, 8, 0.15) 18%, rgba(5, 6, 8, 0.08) 78%, rgba(5, 6, 8, 0.74) 100%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      width: min(1320px, 100%);
+      margin: 0 auto;
+      padding: calc(var(--nav-height) + 2rem) 1rem 2.5rem;
+      position: relative;
+      z-index: 1;
+      display: grid;
+      align-items: end;
+    }
+
+    .hero-content {
+      max-width: 650px;
+      display: grid;
+      gap: 1.2rem;
+      padding-bottom: 1.25rem;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      width: fit-content;
+      padding: 0.55rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.78rem;
+      letter-spacing: 0.16rem;
+      text-transform: uppercase;
+      color: #dfe8ff;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .hero-tag::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: linear-gradient(120deg, var(--cyan), var(--red));
+      box-shadow: 0 0 16px rgba(72, 213, 255, 0.8);
+    }
+
+    .hero-content h1 {
+      font-size: clamp(3.4rem, 13vw, 7rem);
+      text-transform: uppercase;
+      max-width: 8ch;
+    }
+
+    .hero-content p {
+      max-width: 35rem;
+      font-size: clamp(1rem, 2.7vw, 1.14rem);
+    }
+
+    .hero-proof {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .proof-chip {
+      padding: 0.75rem 1rem;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      min-width: 120px;
+    }
+
+    .proof-chip strong {
+      display: block;
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+
+    .proof-chip span {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .scroll-cue {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-top: 1rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.18rem;
+      text-transform: uppercase;
+      color: #c8d4ef;
+      opacity: 0.92;
+    }
+
+    .scroll-wheel {
+      width: 24px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1.6px solid rgba(255, 255, 255, 0.28);
+      display: grid;
+      place-items: start center;
+      padding-top: 0.45rem;
+    }
+
+    .scroll-wheel::after {
+      content: "";
+      width: 4px;
+      height: 9px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, var(--cyan), var(--red));
+      animation: scrollPulse 1.5s ease-in-out infinite;
+    }
+
+    .about-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .about-visual {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      min-height: 440px;
+    }
+
+    .about-visual img {
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(9, 12, 18, 0.04), rgba(9, 12, 18, 0.6)),
+        linear-gradient(120deg, rgba(72, 213, 255, 0.08), transparent 45%, rgba(255, 61, 110, 0.16));
+    }
+
+    .medalist-badge {
+      position: absolute;
+      left: 1rem;
+      right: 1rem;
+      bottom: 1rem;
+      padding: 1rem 1.1rem;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      z-index: 1;
+    }
+
+    .medalist-badge strong {
+      display: block;
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+    }
+
+    .medalist-badge span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .about-copy {
+      display: grid;
+      gap: 1.25rem;
+      align-content: center;
+    }
+
+    .about-copy h3 {
+      font-family: "Montserrat", sans-serif;
+      text-transform: uppercase;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1;
+    }
+
+    .about-highlights {
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .highlight-item {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      color: #dde7ff;
+    }
+
+    .highlight-dot {
+      flex: 0 0 10px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gradient);
+      box-shadow: 0 0 18px rgba(72, 213, 255, 0.75);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 0.6rem;
+    }
+
+    .stat-card {
+      padding: 1.25rem 1rem;
+      border-radius: 22px;
+      text-align: center;
+    }
+
+    .stat-card strong {
+      display: block;
+      font-family: "Montserrat", sans-serif;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      line-height: 1;
+      margin-bottom: 0.4rem;
+    }
+
+    .stat-card span {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .programs-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .program-card {
+      padding: 1.5rem;
+      border-radius: 24px;
+      min-height: 100%;
+      display: grid;
+      gap: 1rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .program-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-glow), var(--shadow);
+    }
+
+    .program-icon {
+      width: 60px;
+      height: 60px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(72, 213, 255, 0.18), rgba(255, 61, 110, 0.15));
+      color: var(--cyan);
+    }
+
+    .program-card h3,
+    .pricing-card h3 {
+      font-family: "Montserrat", sans-serif;
+      text-transform: uppercase;
+      line-height: 1.05;
+      font-size: 1.45rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .gallery-item {
+      position: relative;
+      min-height: 260px;
+      border-radius: 24px;
+      overflow: hidden;
+    }
+
+    .gallery-item img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+
+    .gallery-item::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(7, 9, 13, 0.04) 0%, rgba(7, 9, 13, 0.82) 100%),
+        linear-gradient(140deg, rgba(72, 213, 255, 0.15), transparent 45%, rgba(255, 61, 110, 0.18));
+      z-index: 1;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      left: 1.1rem;
+      right: 1.1rem;
+      bottom: 1rem;
+      z-index: 2;
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .gallery-caption h4 {
+      font-family: "Montserrat", sans-serif;
+      text-transform: uppercase;
+      font-size: 1rem;
+    }
+
+    .gallery-caption span {
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .gallery-tag {
+      padding: 0.42rem 0.78rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14rem;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      white-space: nowrap;
+    }
+
+    .testimonials-shell {
+      position: relative;
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .testimonials-track {
+      position: relative;
+      min-height: 340px;
+    }
+
+    .testimonial {
+      position: absolute;
+      inset: 0;
+      padding: 1.75rem;
+      border-radius: 28px;
+      display: grid;
+      gap: 1.2rem;
+      opacity: 0;
+      transform: translateX(40px) scale(0.98);
+      pointer-events: none;
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    .testimonial.active {
+      opacity: 1;
+      transform: translateX(0) scale(1);
+      pointer-events: auto;
+    }
+
+    .stars {
+      display: inline-flex;
+      gap: 0.28rem;
+      color: #ffd86c;
+      font-size: 1rem;
+      letter-spacing: 0.1rem;
+    }
+
+    .testimonial p {
+      font-size: clamp(1rem, 2.4vw, 1.12rem);
+      max-width: 48rem;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .testimonial-avatar {
+      width: 62px;
+      height: 62px;
+      border-radius: 18px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .testimonial-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .testimonial-author strong {
+      display: block;
+      font-size: 1rem;
+    }
+
+    .testimonial-author span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .testimonial-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .testimonial-dots {
+      display: inline-flex;
+      gap: 0.55rem;
+    }
+
+    .testimonial-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(255, 255, 255, 0.16);
+      cursor: pointer;
+      transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .testimonial-dot.active {
+      background: linear-gradient(135deg, var(--cyan), var(--red));
+      transform: scale(1.15);
+      box-shadow: 0 0 18px rgba(72, 213, 255, 0.55);
+    }
+
+    .testimonial-arrows {
+      display: flex;
+      gap: 0.65rem;
+    }
+
+    .arrow-btn {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      cursor: pointer;
+      transition: transform 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .arrow-btn:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.08);
+      box-shadow: var(--shadow-glow);
+    }
+
+    .pricing-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .pricing-card {
+      position: relative;
+      padding: 1.7rem;
+      border-radius: 28px;
+      display: grid;
+      gap: 1.15rem;
+      overflow: hidden;
+    }
+
+    .pricing-card.featured {
+      background:
+        linear-gradient(180deg, rgba(18, 25, 38, 0.9), rgba(9, 13, 21, 0.95)),
+        var(--gradient-soft);
+      box-shadow: var(--shadow-glow), var(--shadow);
+      transform: translateY(-4px);
+    }
+
+    .pricing-card::after {
+      content: "";
+      position: absolute;
+      inset: auto -20% -38% auto;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(72, 213, 255, 0.18), transparent 70%);
+      pointer-events: none;
+    }
+
+    .plan-label {
+      display: inline-flex;
+      width: fit-content;
+      padding: 0.45rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      color: #dce6ff;
+      font-size: 0.76rem;
+      letter-spacing: 0.14rem;
+      text-transform: uppercase;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 0.45rem;
+      font-family: "Montserrat", sans-serif;
+    }
+
+    .price-row strong {
+      font-size: clamp(2.3rem, 5vw, 3.3rem);
+      line-height: 1;
+    }
+
+    .price-row span {
+      color: var(--muted);
+    }
+
+    .feature-list {
+      display: grid;
+      gap: 0.8rem;
+      list-style: none;
+    }
+
+    .feature-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      color: #e2eaff;
+    }
+
+    .feature-list li::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background: var(--gradient);
+      box-shadow: 0 0 16px rgba(72, 213, 255, 0.6);
+    }
+
+    .cta-panel {
+      position: relative;
+      padding: 2rem;
+      border-radius: 32px;
+      overflow: hidden;
+      display: grid;
+      gap: 1rem;
+      text-align: center;
+      justify-items: center;
+      background:
+        linear-gradient(135deg, rgba(72, 213, 255, 0.15), rgba(139, 92, 246, 0.15), rgba(255, 61, 110, 0.18)),
+        rgba(10, 14, 22, 0.82);
+    }
+
+    .cta-panel::before {
+      content: "";
+      position: absolute;
+      inset: -25% auto auto -15%;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(72, 213, 255, 0.2), transparent 72%);
+      pointer-events: none;
+    }
+
+    .cta-panel::after {
+      content: "";
+      position: absolute;
+      inset: auto -12% -30% auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 61, 110, 0.22), transparent 72%);
+      pointer-events: none;
+    }
+
+    .cta-panel h2 {
+      font-size: clamp(2.35rem, 7vw, 4.6rem);
+      text-transform: uppercase;
+      max-width: 11ch;
+    }
+
+    .contact-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .contact-card,
+    .contact-form {
+      padding: 1.5rem;
+      border-radius: 28px;
+      height: 100%;
+    }
+
+    .contact-card {
+      display: grid;
+      gap: 1.2rem;
+      align-content: start;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      color: #dde7ff;
+    }
+
+    .contact-item svg {
+      width: 20px;
+      height: 20px;
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-top: 0.35rem;
+    }
+
+    .social-link {
+      width: 50px;
+      height: 50px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .social-link:hover {
+      transform: translateY(-3px);
+      border-color: rgba(72, 213, 255, 0.32);
+      box-shadow: var(--shadow-glow);
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .field {
+      display: grid;
+      gap: 0.55rem;
+    }
+
+    .field label {
+      color: #dce6ff;
+      font-size: 0.9rem;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 0.95rem 1rem;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      border-color: rgba(72, 213, 255, 0.35);
+      box-shadow: 0 0 0 4px rgba(72, 213, 255, 0.08);
+      background: rgba(255, 255, 255, 0.045);
+    }
+
+    .form-note {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .footer {
+      padding: 1rem 0 2rem;
+    }
+
+    .footer-copy {
+      width: var(--container);
+      margin: 0 auto;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(42px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes ripple {
+      0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0.55;
+      }
+      100% {
+        transform: translate(-50%, -50%) scale(14);
+        opacity: 0;
+      }
+    }
+
+    @keyframes scrollPulse {
+      0%, 100% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      50% {
+        transform: translateY(12px);
+        opacity: 0.55;
+      }
+    }
+
+    @keyframes heroRise {
+      from {
+        opacity: 0;
+        transform: translateY(34px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-content > * {
+      opacity: 0;
+      animation: heroRise 0.9s ease forwards;
+    }
+
+    .hero-content > *:nth-child(1) {
+      animation-delay: 0.12s;
+    }
+
+    .hero-content > *:nth-child(2) {
+      animation-delay: 0.22s;
+    }
+
+    .hero-content > *:nth-child(3) {
+      animation-delay: 0.32s;
+    }
+
+    .hero-content > *:nth-child(4) {
+      animation-delay: 0.42s;
+    }
+
+    .hero-content > *:nth-child(5) {
+      animation-delay: 0.52s;
+    }
+
+    .hero-content > *:nth-child(6) {
+      animation-delay: 0.62s;
+    }
+
+    @media (min-width: 720px) {
+      .nav-inner {
+        gap: 1.25rem;
+      }
+
+      .programs-grid,
+      .pricing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .gallery-item.tall {
+        min-height: 430px;
+      }
+
+      .gallery-item.wide {
+        grid-column: span 2;
+      }
+
+      .contact-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+      }
+
+      .form-grid.two-up {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 900px) {
+      .desktop-only {
+        display: inline-flex;
+      }
+
+      .nav-toggle {
+        display: none;
+      }
+
+      .nav-links {
+        position: static;
+        display: flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0;
+        background: transparent;
+        border: 0;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: none;
+      }
+
+      .nav-links a {
+        padding: 0.55rem 0.85rem;
+      }
+
+      .hero-inner {
+        padding: calc(var(--nav-height) + 2.4rem) 2rem 2.75rem;
+        align-items: center;
+      }
+
+      .hero-content {
+        max-width: 620px;
+        padding-top: 0.5rem;
+        padding-bottom: 0;
+      }
+
+      .hero-content h1 {
+        font-size: clamp(4rem, 8.4vw, 6.6rem);
+      }
+
+      .hero-proof {
+        margin-top: 1.35rem;
+      }
+
+      .about-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        align-items: stretch;
+      }
+
+      .programs-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .pricing-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .testimonial {
+        padding: 2.2rem;
+      }
+    }
+
+    @media (min-width: 1040px) {
+      .gallery-grid {
+        grid-template-columns: 1.05fr 0.95fr 0.95fr;
+        grid-auto-rows: 260px;
+      }
+
+      .gallery-item.tall {
+        grid-row: span 2;
+      }
+
+      .gallery-item.wide {
+        grid-column: span 2;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-core"></div>
+    <div class="loader-text">Loading Power</div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="Shivani Tripathi home">
+        <div class="brand-mark"><span>ST</span></div>
+        <span>Shivani Tripathi</span>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-secondary desktop-only ripple-button"><span>Join Now</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h16v2H4zm0 8h16v2H4zm0-4h16v2H4z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-tag">Elite Coaching For Women Who Want More</div>
+          <h1>UNLEASH <span class="gradient-text">YOUR POWER</span></h1>
+          <p>Train like a champion with expert coaching, performance programming, and a mindset built for strength, transformation, and stage-ready confidence.</p>
+          <div class="button-group">
+            <a href="#contact" class="btn btn-primary ripple-button"><span>Join Now</span></a>
+            <a href="#programs" class="btn btn-ghost ripple-button"><span>View Programs</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-chip">
+              <strong>1:1</strong>
+              <span>Customized coaching</span>
+            </div>
+            <div class="proof-chip">
+              <strong>Medalist</strong>
+              <span>State and national level</span>
+            </div>
+            <div class="proof-chip">
+              <strong>Results</strong>
+              <span>Fat loss to powerlifting prep</span>
+            </div>
+          </div>
+          <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+            <span class="scroll-wheel"></span>
+            <span>Scroll For Impact</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal glow-border">
+            <img src="https://images.unsplash.com/photo-1599058918144-1ffabb6ab9a0?auto=format&fit=crop&w=1200&q=80" alt="Female athlete training with battle ropes in a gym">
+            <div class="medalist-badge glass">
+              <div>
+                <strong>National & State Medalist</strong>
+                <span>Strength built through discipline, grit, and competitive excellence.</span>
+              </div>
+              <div class="plan-label">Champion Mindset</div>
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <div class="section-header" style="margin-bottom:0;">
+              <span class="eyebrow">About The Trainer</span>
+              <h2>Strength Coaching With <span class="gradient-text">Proven Edge</span></h2>
+              <p>Shivani-style coaching blends athletic intensity, technical precision, and real accountability so every session moves you closer to a stronger body and sharper mindset.</p>
+            </div>
+
+            <h3>Built for women chasing transformation, not excuses.</h3>
+            <p>Whether your goal is fat loss, confidence, powerlifting totals, or a complete lifestyle reset, every program is structured around your schedule, your body, and your next breakthrough.</p>
+
+            <div class="about-highlights">
+              <div class="highlight-item"><span class="highlight-dot"></span><span>Competition-tested programming with progressive overload and recovery built in.</span></div>
+              <div class="highlight-item"><span class="highlight-dot"></span><span>Technique-first coaching for squats, bench, deadlifts, mobility, and strength confidence.</span></div>
+              <div class="highlight-item"><span class="highlight-dot"></span><span>High-touch support with nutrition guidance, weekly check-ins, and mindset accountability.</span></div>
+            </div>
+
+            <div class="stats-grid">
+              <div class="stat-card glass glow-border">
+                <strong><span class="counter" data-target="500">0</span>+</strong>
+                <span>Clients Trained</span>
+              </div>
+              <div class="stat-card glass glow-border">
+                <strong><span class="counter" data-target="18">0</span>+</strong>
+                <span>Medals Won</span>
+              </div>
+              <div class="stat-card glass glow-border">
+                <strong><span class="counter" data-target="320">0</span>+</strong>
+                <span>Transformations</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Programs</span>
+          <h2>Train For Results That <span class="gradient-text">Actually Last</span></h2>
+          <p>Every coaching path is engineered to build strength, change physiques, and create momentum you can sustain beyond motivation spikes.</p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card glass glow-border reveal">
+            <div class="program-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 9h3V6h2v3h6V6h2v3h3v2h-3v2h3v2h-3v3h-2v-3H9v3H7v-3H4v-2h3v-2H4zm5 2v2h6v-2z"></path>
+              </svg>
+            </div>
+            <h3>Fat Loss Program</h3>
+            <p>Smart calorie guidance, metabolic training, and structured lifting to sculpt a leaner, stronger body without crash methods.</p>
+            <a href="#pricing" class="btn btn-ghost ripple-button"><span>Explore Plan</span></a>
+          </article>
+
+          <article class="program-card glass glow-border reveal">
+            <div class="program-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M2 10h3l2-3 3 9 4-12 2 6h6v2h-7l-1-3-4 12-3-9-1 2H2z"></path>
+              </svg>
+            </div>
+            <h3>Strength Training</h3>
+            <p>Build a powerful physique with progressive programming, movement coaching, and recovery systems designed for measurable strength gains.</p>
+            <a href="#pricing" class="btn btn-ghost ripple-button"><span>Build Strength</span></a>
+          </article>
+
+          <article class="program-card glass glow-border reveal">
+            <div class="program-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M2 9h3V7a2 2 0 0 1 2-2h1v2H7v10h1v2H7a2 2 0 0 1-2-2v-2H2v-2h3v-2H2zm20 0v2h-3v2h3v2h-3v2a2 2 0 0 1-2 2h-1v-2h1V7h-1V5h1a2 2 0 0 1 2 2v2zm-10-1h2v8h-2z"></path>
+              </svg>
+            </div>
+            <h3>Powerlifting Coaching</h3>
+            <p>Technical mastery for squat, bench, and deadlift with peak cycles, attempt strategy, and confident performance under pressure.</p>
+            <a href="#pricing" class="btn btn-ghost ripple-button"><span>Lift Heavier</span></a>
+          </article>
+
+          <article class="program-card glass glow-border reveal">
+            <div class="program-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 5h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-6l-4 4v-4H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm2 4v2h12V9zm0 4v2h8v-2z"></path>
+              </svg>
+            </div>
+            <h3>Online Coaching</h3>
+            <p>Remote support with app-based programming, video feedback, habit tracking, and direct access for consistent progress anywhere.</p>
+            <a href="#contact" class="btn btn-ghost ripple-button"><span>Train Online</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Transformation Gallery</span>
+          <h2>Proof In Every <span class="gradient-text">Rep, Set, And Shift</span></h2>
+          <p>From first-day confidence to competition-ready intensity, the journey is visible in the work, the posture, and the energy.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item tall reveal glow-border">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=80" alt="Strong woman training with barbell in gym">
+            <div class="gallery-caption">
+              <div>
+                <h4>Power & Precision</h4>
+                <span>Technique-led coaching for stronger lifts</span>
+              </div>
+              <div class="gallery-tag">Performance</div>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal glow-border">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1200&q=80" alt="Woman working out with ropes in a modern fitness studio">
+            <div class="gallery-caption">
+              <div>
+                <h4>Conditioning Upgrade</h4>
+                <span>Stronger engine, sharper definition</span>
+              </div>
+              <div class="gallery-tag">Athletic</div>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal glow-border">
+            <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=1200&q=80" alt="Athletic woman strength training with dumbbells">
+            <div class="gallery-caption">
+              <div>
+                <h4>Body Recomposition</h4>
+                <span>Lean muscle and confidence-driven shape</span>
+              </div>
+              <div class="gallery-tag">Transform</div>
+            </div>
+          </div>
+
+          <div class="gallery-item wide reveal glow-border">
+            <img src="https://images.unsplash.com/photo-1517838277537-8b5caa3b8f0b?auto=format&fit=crop&w=1600&q=80" alt="Female athlete training intensely in a premium gym">
+            <div class="gallery-caption">
+              <div>
+                <h4>Champion Energy</h4>
+                <span>Focused sessions that turn discipline into visible results</span>
+              </div>
+              <div class="gallery-tag">Mindset</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Testimonials</span>
+          <h2>Women Who Trained Hard And <span class="gradient-text">Changed Everything</span></h2>
+          <p>Coaching is personal here. The strongest stories come from clients who stayed consistent, trusted the process, and unlocked a version of themselves they had not met before.</p>
+        </div>
+
+        <div class="testimonials-shell reveal">
+          <div class="testimonials-track">
+            <article class="testimonial glass glow-border active">
+              <div class="stars" aria-label="5 star rating">★★★★★</div>
+              <p>“I came in for fat loss and ended up discovering strength I never knew I had. The structure, check-ins, and coaching style kept me locked in for months, and my confidence changed with my body.”</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">
+                  <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80" alt="Portrait of female client Aanya">
+                </div>
+                <div>
+                  <strong>Aanya Patel</strong>
+                  <span>Lost 11kg • Built visible strength</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial glass glow-border">
+              <div class="stars" aria-label="5 star rating">★★★★★</div>
+              <p>“My squat and deadlift numbers exploded once I started powerlifting prep here. Every cue made sense, every phase had purpose, and I felt competition-ready instead of overwhelmed.”</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">
+                  <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" alt="Portrait of female client Meera">
+                </div>
+                <div>
+                  <strong>Meera Shah</strong>
+                  <span>State meet debut • +52kg total</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial glass glow-border">
+              <div class="stars" aria-label="5 star rating">★★★★★</div>
+              <p>“Online coaching gave me everything I needed even from another city. My workouts were clear, my technique feedback was fast, and I finally stopped guessing what to do in the gym.”</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">
+                  <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=400&q=80" alt="Portrait of female client Riya">
+                </div>
+                <div>
+                  <strong>Riya Desai</strong>
+                  <span>Online client • 6-month transformation</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="testimonial-nav">
+            <div class="testimonial-dots" id="testimonialDots" aria-label="Testimonial navigation"></div>
+            <div class="testimonial-arrows">
+              <button class="arrow-btn" id="prevTestimonial" aria-label="Previous testimonial">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                  <path d="m14.7 17.3-1.4 1.4L7 12.4l6.3-6.3 1.4 1.4-4.9 4.9z"></path>
+                </svg>
+              </button>
+              <button class="arrow-btn" id="nextTestimonial" aria-label="Next testimonial">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                  <path d="m9.3 6.7 1.4-1.4 6.3 6.3-6.3 6.3-1.4-1.4 4.9-4.9z"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Pricing Plans</span>
+          <h2>Choose The Level That Matches Your <span class="gradient-text">Ambition</span></h2>
+          <p>Premium coaching is not just access to workouts. It is structure, feedback, accountability, and a system that keeps you moving forward.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card glass glow-border reveal">
+            <span class="plan-label">Basic</span>
+            <h3>Momentum Start</h3>
+            <p>For women beginning their transformation journey with a strong foundation and a clear plan.</p>
+            <div class="price-row">
+              <strong>₹3,999</strong>
+              <span>/ month</span>
+            </div>
+            <ul class="feature-list">
+              <li>Customized monthly workout split</li>
+              <li>Nutrition guidance essentials</li>
+              <li>Weekly progress tracking</li>
+              <li>Community accountability access</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary ripple-button"><span>Choose Basic</span></a>
+          </article>
+
+          <article class="pricing-card featured glow-border reveal">
+            <span class="plan-label">Pro</span>
+            <h3>Performance Build</h3>
+            <p>For serious clients who want visible physique change and advanced strength coaching with direct support.</p>
+            <div class="price-row">
+              <strong>₹6,999</strong>
+              <span>/ month</span>
+            </div>
+            <ul class="feature-list">
+              <li>Fully personalized strength and fat loss plan</li>
+              <li>Technique review with weekly adjustments</li>
+              <li>Priority WhatsApp check-ins</li>
+              <li>Habit, recovery, and accountability system</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary ripple-button"><span>Go Pro</span></a>
+          </article>
+
+          <article class="pricing-card glass glow-border reveal">
+            <span class="plan-label">Elite</span>
+            <h3>Competition Ready</h3>
+            <p>For athletes chasing maximum performance, meet prep, and a high-touch coaching experience from start to platform.</p>
+            <div class="price-row">
+              <strong>₹11,999</strong>
+              <span>/ month</span>
+            </div>
+            <ul class="feature-list">
+              <li>Powerlifting-specific periodization</li>
+              <li>Detailed lift analysis and peak planning</li>
+              <li>Nutrition strategy with regular fine-tuning</li>
+              <li>Direct premium support and prep oversight</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary ripple-button"><span>Join Elite</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cta">
+      <div class="container">
+        <div class="cta-panel glass glow-border reveal">
+          <span class="plan-label">Ready To Begin</span>
+          <h2>Start Your Fitness Journey <span class="gradient-text">Today</span></h2>
+          <p>Build strength, drop limits, and train with coaching that meets your ambition every single week.</p>
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" class="btn btn-primary ripple-button"><span>DM for Coaching</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Contact</span>
+          <h2>Train From <span class="gradient-text">Ahmedabad</span> To Anywhere</h2>
+          <p>Reach out for coaching inquiries, transformation goals, powerlifting prep, or a plan tailored to your current level.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card glass glow-border reveal">
+            <div class="contact-info">
+              <h3 style="font-family:'Montserrat',sans-serif;text-transform:uppercase;font-size:1.9rem;line-height:1.05;">Let’s Build Your Next Stronger Chapter</h3>
+              <p>Serious coaching, premium support, and a motivational environment built around progress you can feel and see.</p>
+            </div>
+
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"></path>
+              </svg>
+              <span>Ahmedabad, Gujarat</span>
+            </div>
+
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 4H4a2 2 0 0 0-2 2v12l4-3h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm-8 7L4 6h16z"></path>
+              </svg>
+              <span>coach@unleashyourpower.fit</span>
+            </div>
+
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6.62 10.79a15.46 15.46 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.56 3.57.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.19 2.45.56 3.57a1 1 0 0 1-.24 1.02z"></path>
+              </svg>
+              <span>+91 98765 43210</span>
+            </div>
+
+            <div>
+              <p style="margin-bottom:0.75rem;">Follow the journey</p>
+              <div class="socials">
+                <a class="social-link glow-border" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5zm10 2a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3zm1.25 1.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"></path>
+                  </svg>
+                </a>
+                <a class="social-link glow-border" href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M13 22v-8h3l1-4h-4V8.2c0-1.16.32-1.95 1.98-1.95H17V2.67C16.62 2.62 15.32 2.5 13.82 2.5 10.68 2.5 8.5 4.42 8.5 7.95V10H5v4h3.5v8z"></path>
+                  </svg>
+                </a>
+                <a class="social-link glow-border" href="https://www.youtube.com/" target="_blank" rel="noreferrer" aria-label="YouTube">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21.8 8s-.2-1.42-.82-2.05C20.2 5.1 19.32 5.1 18.93 5.05 16.14 4.85 12 4.85 12 4.85h-.01s-4.14 0-6.92.2c-.39.05-1.27.05-2.05.9C2.4 6.58 2.2 8 2.2 8S2 9.67 2 11.33v1.55C2 14.55 2.2 16.2 2.2 16.2s.2 1.42.82 2.05c.78.84 1.8.81 2.26.9 1.64.16 6.72.2 6.72.2s4.14 0 6.93-.2c.39-.05 1.27-.05 2.05-.9.62-.63.82-2.05.82-2.05s.2-1.65.2-3.32v-1.55C22 9.67 21.8 8 21.8 8zM9.75 15.02V8.98l5.8 3.03z"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form glass glow-border reveal" action="#" method="post">
+            <div class="form-grid two-up">
+              <div class="field">
+                <label for="name">Your Name</label>
+                <input id="name" name="name" type="text" placeholder="Enter your name" required>
+              </div>
+              <div class="field">
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" placeholder="Enter your email" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="goal">Your Goal</label>
+              <input id="goal" name="goal" type="text" placeholder="Fat loss, strength, powerlifting, online coaching">
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell us where you are now and where you want to go." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary ripple-button"><span>Send Message</span></button>
+            <p class="form-note">Prefer Instagram? Use the “DM for Coaching” button above for a faster response.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-copy">
+      <span>© 2026 Shivani Tripathi Coaching. All rights reserved.</span>
+      <span>Built for strength, confidence, and elite transformation.</span>
+    </div>
+  </footer>
+
+  <script>
+    const loader = document.getElementById("pageLoader");
+    const navbar = document.getElementById("navbar");
+    const navToggle = document.getElementById("navToggle");
+    const navMenu = document.getElementById("navMenu");
+    const navLinks = navMenu.querySelectorAll("a");
+
+    window.addEventListener("load", () => {
+      setTimeout(() => loader.classList.add("hidden"), 700);
+    });
+
+    const setNavbarState = () => {
+      navbar.classList.toggle("scrolled", window.scrollY > 36);
+    };
+
+    setNavbarState();
+    window.addEventListener("scroll", setNavbarState);
+
+    navToggle.addEventListener("click", () => {
+      const isActive = navMenu.classList.toggle("active");
+      navToggle.setAttribute("aria-expanded", String(isActive));
+    });
+
+    navLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("active");
+        navToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.addEventListener("click", (event) => {
+      if (window.innerWidth >= 900) return;
+      if (!navMenu.contains(event.target) && !navToggle.contains(event.target)) {
+        navMenu.classList.remove("active");
+        navToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.18 }
+    );
+
+    document.querySelectorAll(".reveal").forEach((item) => revealObserver.observe(item));
+
+    const counters = document.querySelectorAll(".counter");
+    let countersStarted = false;
+
+    const animateCounter = (counter) => {
+      const target = Number(counter.dataset.target);
+      const duration = 1800;
+      const startTime = performance.now();
+
+      const update = (now) => {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        counter.textContent = Math.floor(target * eased);
+        if (progress < 1) {
+          requestAnimationFrame(update);
+        } else {
+          counter.textContent = target;
+        }
+      };
+
+      requestAnimationFrame(update);
+    };
+
+    const statsSection = document.querySelector("#about");
+    const counterObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting && !countersStarted) {
+            counters.forEach(animateCounter);
+            countersStarted = true;
+            counterObserver.disconnect();
+          }
+        });
+      },
+      { threshold: 0.35 }
+    );
+
+    if (statsSection) {
+      counterObserver.observe(statsSection);
+    }
+
+    const rippleButtons = document.querySelectorAll(".ripple-button");
+    rippleButtons.forEach((button) => {
+      button.addEventListener("click", (event) => {
+        const rect = button.getBoundingClientRect();
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+        button.style.setProperty("--ripple-x", `${x}px`);
+        button.style.setProperty("--ripple-y", `${y}px`);
+        button.classList.remove("ripple-active");
+        void button.offsetWidth;
+        button.classList.add("ripple-active");
+      });
+    });
+
+    const testimonials = Array.from(document.querySelectorAll(".testimonial"));
+    const dotsContainer = document.getElementById("testimonialDots");
+    const prevButton = document.getElementById("prevTestimonial");
+    const nextButton = document.getElementById("nextTestimonial");
+    let currentIndex = 0;
+    let testimonialTimer;
+
+    const updateTestimonials = (index) => {
+      testimonials.forEach((testimonial, i) => {
+        testimonial.classList.toggle("active", i === index);
+      });
+
+      const dots = dotsContainer.querySelectorAll(".testimonial-dot");
+      dots.forEach((dot, i) => {
+        dot.classList.toggle("active", i === index);
+        dot.setAttribute("aria-selected", String(i === index));
+      });
+    };
+
+    const goToTestimonial = (index) => {
+      currentIndex = (index + testimonials.length) % testimonials.length;
+      updateTestimonials(currentIndex);
+      resetTimer();
+    };
+
+    testimonials.forEach((_, index) => {
+      const dot = document.createElement("button");
+      dot.className = "testimonial-dot" + (index === 0 ? " active" : "");
+      dot.type = "button";
+      dot.setAttribute("aria-label", `Go to testimonial ${index + 1}`);
+      dot.setAttribute("aria-selected", String(index === 0));
+      dot.addEventListener("click", () => goToTestimonial(index));
+      dotsContainer.appendChild(dot);
+    });
+
+    const nextTestimonial = () => {
+      currentIndex = (currentIndex + 1) % testimonials.length;
+      updateTestimonials(currentIndex);
+    };
+
+    const resetTimer = () => {
+      window.clearInterval(testimonialTimer);
+      testimonialTimer = window.setInterval(nextTestimonial, 5000);
+    };
+
+    prevButton.addEventListener("click", () => goToTestimonial(currentIndex - 1));
+    nextButton.addEventListener("click", () => goToTestimonial(currentIndex + 1));
+
+    updateTestimonials(currentIndex);
+    resetTimer();
+
+    const form = document.querySelector(".contact-form");
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const submitButton = form.querySelector('button[type="submit"] span');
+      submitButton.textContent = "Message Sent";
+      setTimeout(() => {
+        submitButton.textContent = "Send Message";
+        form.reset();
+      }, 1800);
+    });
+  </script>
+</body>
+</html>
